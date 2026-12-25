@@ -1,0 +1,22 @@
+{
+  "name": "website",
+  "version": "1.0.0",
+  "description": "Your AI plans, writes, designs, builds and checks a website that does not look like a template.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "homepage": "https://mbai-group.com/open-source",
+  "repository": "https://github.com/mohanadbarakattt/website-skills",
+  "license": "MIT",
+  "keywords": [
+    "web-design",
+    "website",
+    "landing-page",
+    "frontend",
+    "copywriting",
+    "ui-design",
+    "claude-skills",
+    "claude-code",
+    "agent-skills"
+  ]
+}
