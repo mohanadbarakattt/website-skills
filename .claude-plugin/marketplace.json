@@ -1,0 +1,14 @@
+{
+  "name": "website-skills",
+  "owner": {
+    "name": "Mohanad Barakat"
+  },
+  "description": "Your AI plans, writes, designs, builds and checks a website that does not look like a template.",
+  "plugins": [
+    {
+      "name": "website",
+      "source": "./",
+      "description": "Your AI plans, writes, designs, builds and checks a website that does not look like a template."
+    }
+  ]
+}
