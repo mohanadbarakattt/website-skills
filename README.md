@@ -65,3 +65,6 @@ Each page gets one job before anyone picks a colour. Then the look, the words, t
 All of them, with pictures and an AI connector: [mbai-group.com/open-source](https://mbai-group.com/open-source)
 
 Did it help, or go wrong? [Open an issue](https://github.com/mohanadbarakattt/website-skills/issues) and say what you asked and what came back.
+
+
+Like this? Tip $5 in crypto: https://nowpayments.io/payment/?iid=5335075414
